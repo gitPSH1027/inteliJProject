@@ -24,7 +24,7 @@ dependencies {
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 	implementation "org.springframework.boot:spring-boot-starter-thymeleaf:3.2.2"
 	implementation "org.springframework.boot:spring-boot-starter-logging:3.2.2"
-	/*implementation "org.springframework.boot:spring-boot-starter-jdbc:3.2.5"
+	implementation "org.springframework.boot:spring-boot-starter-jdbc:3.2.5"
 
 	// lombok
 	compileOnly "org.projectlombok:lombok:1.18.32"
@@ -41,7 +41,7 @@ dependencies {
 	// Gson
 	implementation "com.google.code.gson:gson:2.10.1"
 
-	testImplementation "org.springframework.boot:spring-boot-starter-test:3.2.5"*/
+	testImplementation "org.springframework.boot:spring-boot-starter-test:3.2.5"
 }
 
 tasks.named('test') {
